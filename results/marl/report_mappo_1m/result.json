@@ -1,0 +1,44 @@
+{
+  "algo": "mappo",
+  "episodes_completed": 10004,
+  "training_wall_time_sec": 2533.76100564003,
+  "checkpoint": "results/marl/report_mappo_1m/checkpoint.pt",
+  "episode_summaries_json": "results/marl/report_mappo_1m/episode_summaries.json",
+  "episode_summaries_csv": "results/marl/report_mappo_1m/episode_summaries.csv",
+  "training_history_json": "results/marl/report_mappo_1m/training_history.json",
+  "training_history_csv": "results/marl/report_mappo_1m/training_history.csv",
+  "scenario_evaluation_json": "results/marl/report_mappo_1m/scenario_evaluation.json",
+  "scenario_evaluation_csv": "results/marl/report_mappo_1m/scenario_evaluation.csv",
+  "last_episode": {
+    "episode_reward": -26.039666175842285,
+    "episode_length": 100,
+    "payload_pos": [
+      0.026842055842280388,
+      0.0313979834318161,
+      0.4587917923927307
+    ],
+    "payload_rpy": [
+      0.018073316663503647,
+      0.7211304903030396,
+      -1.2482874393463135
+    ],
+    "payload_vel": [
+      0.5396752953529358,
+      -0.1721387505531311,
+      -0.4958661198616028
+    ],
+    "payload_ang_vel": [
+      2.2913455963134766,
+      2.7728066444396973,
+      -5.0329999923706055
+    ],
+    "health_states": [
+      1,
+      0
+    ],
+    "effectiveness": [
+      0.6935928522946961,
+      1.0
+    ]
+  }
+}

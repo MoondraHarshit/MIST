@@ -1,0 +1,1367 @@
+{
+  "config_0_0": {
+    "num_episodes": 20,
+    "avg_reward_mean": -0.3110632300376892,
+    "avg_reward_std": 0.0,
+    "payload_drift_mean": 0.5740405029058455,
+    "payload_drift_std": 1.1102230246251565e-16,
+    "avg_velocity_mean": 0.10273293405771255,
+    "avg_velocity_std": 0.0,
+    "health_accuracy_mean": 1.0,
+    "health_accuracy_std": 0.0,
+    "effectiveness_mae_mean": 5.960464477539064e-10,
+    "effectiveness_mae_std": 1.0339757656912846e-25,
+    "episodes": [
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3110632300376892,
+        "payload_drift": 0.5740405029058456,
+        "avg_velocity": 0.10273293405771255,
+        "avg_force_magnitude": 0.16400324926627716,
+        "health_accuracy": 1.0,
+        "effectiveness_mae": 5.960464477539063e-10
+      }
+    ]
+  },
+  "config_1_0": {
+    "num_episodes": 20,
+    "avg_reward_mean": -0.3254986971616745,
+    "avg_reward_std": 0.005442837060487079,
+    "payload_drift_mean": 0.5804860752224923,
+    "payload_drift_std": 0.0020376082976858194,
+    "avg_velocity_mean": 0.14086979068815708,
+    "avg_velocity_std": 0.03388599855417225,
+    "health_accuracy_mean": 0.8839999999999998,
+    "health_accuracy_std": 0.08146471628870992,
+    "effectiveness_mae_mean": 0.08103568621869647,
+    "effectiveness_mae_std": 0.005102242734369062,
+    "episodes": [
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3314753770828247,
+        "payload_drift": 0.5826563578844071,
+        "avg_velocity": 0.178806871175766,
+        "avg_force_magnitude": 0.31562854635004434,
+        "health_accuracy": 0.955,
+        "effectiveness_mae": 0.07954031187666864
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32960280776023865,
+        "payload_drift": 0.5820355385541915,
+        "avg_velocity": 0.16676387190818787,
+        "avg_force_magnitude": 0.3028164439262464,
+        "health_accuracy": 0.945,
+        "effectiveness_mae": 0.07963445451197002
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3171041011810303,
+        "payload_drift": 0.5770705127716065,
+        "avg_velocity": 0.09172333031892776,
+        "avg_force_magnitude": 0.19542004037188213,
+        "health_accuracy": 0.75,
+        "effectiveness_mae": 0.07646809128184623
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3187369406223297,
+        "payload_drift": 0.5779172301292419,
+        "avg_velocity": 0.09900489449501038,
+        "avg_force_magnitude": 0.20518630937257512,
+        "health_accuracy": 0.75,
+        "effectiveness_mae": 0.09187609680939594
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3172127604484558,
+        "payload_drift": 0.5771251946687699,
+        "avg_velocity": 0.09211735427379608,
+        "avg_force_magnitude": 0.19602619069694277,
+        "health_accuracy": 0.75,
+        "effectiveness_mae": 0.07755859932485379
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3209594488143921,
+        "payload_drift": 0.5789709520339966,
+        "avg_velocity": 0.11016523092985153,
+        "avg_force_magnitude": 0.23342792614771649,
+        "health_accuracy": 0.86,
+        "effectiveness_mae": 0.07587757664227422
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32652732729911804,
+        "payload_drift": 0.5809836411476135,
+        "avg_velocity": 0.14646030962467194,
+        "avg_force_magnitude": 0.27871944181533126,
+        "health_accuracy": 0.93,
+        "effectiveness_mae": 0.08035981557513795
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3184278905391693,
+        "payload_drift": 0.5777555763721466,
+        "avg_velocity": 0.09736640006303787,
+        "avg_force_magnitude": 0.2032086978299118,
+        "health_accuracy": 0.75,
+        "effectiveness_mae": 0.08923130023418924
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3330077826976776,
+        "payload_drift": 0.583146014213562,
+        "avg_velocity": 0.1884724646806717,
+        "avg_force_magnitude": 0.32267947350096593,
+        "health_accuracy": 0.955,
+        "effectiveness_mae": 0.08025296574326422
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3276154398918152,
+        "payload_drift": 0.5813443464040756,
+        "avg_velocity": 0.15372009575366974,
+        "avg_force_magnitude": 0.2877642105484717,
+        "health_accuracy": 0.935,
+        "effectiveness_mae": 0.07918395241655567
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3249407112598419,
+        "payload_drift": 0.5804592061042786,
+        "avg_velocity": 0.13576453924179077,
+        "avg_force_magnitude": 0.2661660246209729,
+        "health_accuracy": 0.915,
+        "effectiveness_mae": 0.0800496695827702
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3249911367893219,
+        "payload_drift": 0.5804753816127777,
+        "avg_velocity": 0.13610602915287018,
+        "avg_force_magnitude": 0.2665773255019829,
+        "health_accuracy": 0.915,
+        "effectiveness_mae": 0.08002935735806117
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3329516351222992,
+        "payload_drift": 0.5831303876638413,
+        "avg_velocity": 0.18810024857521057,
+        "avg_force_magnitude": 0.32243920823969985,
+        "health_accuracy": 0.955,
+        "effectiveness_mae": 0.08023651922296296
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.31923049688339233,
+        "payload_drift": 0.5781786125898362,
+        "avg_velocity": 0.10178369283676147,
+        "avg_force_magnitude": 0.2083854201900686,
+        "health_accuracy": 0.75,
+        "effectiveness_mae": 0.09586766344164634
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33317071199417114,
+        "payload_drift": 0.5831896048784256,
+        "avg_velocity": 0.18954969942569733,
+        "avg_force_magnitude": 0.3232611517554751,
+        "health_accuracy": 0.955,
+        "effectiveness_mae": 0.08038817707727525
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3254953622817993,
+        "payload_drift": 0.5806447404623032,
+        "avg_velocity": 0.13951733708381653,
+        "avg_force_magnitude": 0.2704829890156836,
+        "health_accuracy": 0.92,
+        "effectiveness_mae": 0.08042574538549792
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3291025459766388,
+        "payload_drift": 0.5818655323982239,
+        "avg_velocity": 0.16348709166049957,
+        "avg_force_magnitude": 0.2989670600772131,
+        "health_accuracy": 0.945,
+        "effectiveness_mae": 0.07974571447328704
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3268902599811554,
+        "payload_drift": 0.5810982465744019,
+        "avg_velocity": 0.14889264106750488,
+        "avg_force_magnitude": 0.28186978832790827,
+        "health_accuracy": 0.93,
+        "effectiveness_mae": 0.0796673944146013
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3313737213611603,
+        "payload_drift": 0.582623079419136,
+        "avg_velocity": 0.17816917598247528,
+        "avg_force_magnitude": 0.3150917656194939,
+        "health_accuracy": 0.95,
+        "effectiveness_mae": 0.07947746484726768
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3211574852466583,
+        "payload_drift": 0.579051348567009,
+        "avg_velocity": 0.1114245355129242,
+        "avg_force_magnitude": 0.23613833707212886,
+        "health_accuracy": 0.865,
+        "effectiveness_mae": 0.07484285415440378
+      }
+    ]
+  },
+  "config_0_1": {
+    "num_episodes": 20,
+    "avg_reward_mean": -0.3247512459754944,
+    "avg_reward_std": 0.005345336988842115,
+    "payload_drift_mean": 0.5798062745034696,
+    "payload_drift_std": 0.0016442335927649573,
+    "avg_velocity_mean": 0.13659920431673528,
+    "avg_velocity_std": 0.03549400310748448,
+    "health_accuracy_mean": 0.88825,
+    "health_accuracy_std": 0.051094887219760056,
+    "effectiveness_mae_mean": 0.056391071261956506,
+    "effectiveness_mae_std": 0.008329148315619888,
+    "episodes": [
+      {
+        "num_steps": 100,
+        "avg_reward": -0.31958693265914917,
+        "payload_drift": 0.5782709068059921,
+        "avg_velocity": 0.10111527144908905,
+        "avg_force_magnitude": 0.2242472890029009,
+        "health_accuracy": 0.86,
+        "effectiveness_mae": 0.0612389955352241
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33223021030426025,
+        "payload_drift": 0.582015306353569,
+        "avg_velocity": 0.187085822224617,
+        "avg_force_magnitude": 0.33686580052064924,
+        "health_accuracy": 0.885,
+        "effectiveness_mae": 0.06061237880876206
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3200590908527374,
+        "payload_drift": 0.5784371107816696,
+        "avg_velocity": 0.10383006185293198,
+        "avg_force_magnitude": 0.23274117266192212,
+        "health_accuracy": 0.89,
+        "effectiveness_mae": 0.055086698129255735
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3223824203014374,
+        "payload_drift": 0.5792404639720917,
+        "avg_velocity": 0.11885470151901245,
+        "avg_force_magnitude": 0.25885772308165883,
+        "health_accuracy": 0.905,
+        "effectiveness_mae": 0.05137996070349248
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3313402533531189,
+        "payload_drift": 0.5817771655321121,
+        "avg_velocity": 0.1809481829404831,
+        "avg_force_magnitude": 0.33441418073349594,
+        "health_accuracy": 0.89,
+        "effectiveness_mae": 0.05860013334492752
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33262237906455994,
+        "payload_drift": 0.5821227568387985,
+        "avg_velocity": 0.18973308801651,
+        "avg_force_magnitude": 0.3377223994983105,
+        "health_accuracy": 0.89,
+        "effectiveness_mae": 0.061476437185415254
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3323909342288971,
+        "payload_drift": 0.5820586782693863,
+        "avg_velocity": 0.18816980719566345,
+        "avg_force_magnitude": 0.3372009664892822,
+        "health_accuracy": 0.89,
+        "effectiveness_mae": 0.06101522308453612
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3169703781604767,
+        "payload_drift": 0.5770027792453766,
+        "avg_velocity": 0.09126535058021545,
+        "avg_force_magnitude": 0.1946759685675694,
+        "health_accuracy": 0.75,
+        "effectiveness_mae": 0.07511796979028906
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3281027674674988,
+        "payload_drift": 0.5808747756481171,
+        "avg_velocity": 0.15879946947097778,
+        "avg_force_magnitude": 0.31479374766533086,
+        "health_accuracy": 0.945,
+        "effectiveness_mae": 0.048215415411878466
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32009410858154297,
+        "payload_drift": 0.5784481900930405,
+        "avg_velocity": 0.10406605899333954,
+        "avg_force_magnitude": 0.23335112960888324,
+        "health_accuracy": 0.89,
+        "effectiveness_mae": 0.054738645968109845
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3231479525566101,
+        "payload_drift": 0.5794470226764679,
+        "avg_velocity": 0.12417349964380264,
+        "avg_force_magnitude": 0.26690966514800574,
+        "health_accuracy": 0.915,
+        "effectiveness_mae": 0.050322811995715
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3212171792984009,
+        "payload_drift": 0.5788914078474044,
+        "avg_velocity": 0.11120571941137314,
+        "avg_force_magnitude": 0.24676489858796039,
+        "health_accuracy": 0.9,
+        "effectiveness_mae": 0.0534793604263408
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3279900848865509,
+        "payload_drift": 0.5808269858360291,
+        "avg_velocity": 0.15813246369361877,
+        "avg_force_magnitude": 0.313778413700943,
+        "health_accuracy": 0.945,
+        "effectiveness_mae": 0.04689909331284997
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3208269476890564,
+        "payload_drift": 0.5787444704771042,
+        "avg_velocity": 0.10875415056943893,
+        "avg_force_magnitude": 0.24273471254448675,
+        "health_accuracy": 0.895,
+        "effectiveness_mae": 0.05363104585030209
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3326939642429352,
+        "payload_drift": 0.5821431225538254,
+        "avg_velocity": 0.19021369516849518,
+        "avg_force_magnitude": 0.33789527638472505,
+        "health_accuracy": 0.89,
+        "effectiveness_mae": 0.061580030955654806
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32725346088409424,
+        "payload_drift": 0.5806140577793122,
+        "avg_velocity": 0.15297384560108185,
+        "avg_force_magnitude": 0.306310378795714,
+        "health_accuracy": 0.94,
+        "effectiveness_mae": 0.045163296076766245
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.31712523102760315,
+        "payload_drift": 0.5770821529626846,
+        "avg_velocity": 0.09178567677736282,
+        "avg_force_magnitude": 0.19554414472986778,
+        "health_accuracy": 0.75,
+        "effectiveness_mae": 0.0767011837756735
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3204435706138611,
+        "payload_drift": 0.5785932552814483,
+        "avg_velocity": 0.10627381503582001,
+        "avg_force_magnitude": 0.23798321995586627,
+        "health_accuracy": 0.895,
+        "effectiveness_mae": 0.05404943716514408
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32139647006988525,
+        "payload_drift": 0.5789535939693451,
+        "avg_velocity": 0.11232556402683258,
+        "avg_force_magnitude": 0.24859037601057224,
+        "health_accuracy": 0.9,
+        "effectiveness_mae": 0.053204966223755416
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3271505832672119,
+        "payload_drift": 0.5805812871456146,
+        "avg_velocity": 0.1522778421640396,
+        "avg_force_magnitude": 0.3054412637585451,
+        "health_accuracy": 0.94,
+        "effectiveness_mae": 0.04530834149503754
+      }
+    ]
+  },
+  "config_1_1": {
+    "num_episodes": 20,
+    "avg_reward_mean": -0.3292847812175751,
+    "avg_reward_std": 0.004802669947826881,
+    "payload_drift_mean": 0.5844050281643868,
+    "payload_drift_std": 0.002813173536998835,
+    "avg_velocity_mean": 0.17461603470146655,
+    "avg_velocity_std": 0.043854639742834656,
+    "health_accuracy_mean": 0.9099999999999999,
+    "health_accuracy_std": 0.06719374970932937,
+    "effectiveness_mae_mean": 0.06037761935311938,
+    "effectiveness_mae_std": 0.015224964684692133,
+    "episodes": [
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32588088512420654,
+        "payload_drift": 0.5826570767164231,
+        "avg_velocity": 0.14597269892692566,
+        "avg_force_magnitude": 0.3404015231132505,
+        "health_accuracy": 0.925,
+        "effectiveness_mae": 0.07624205212594448
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3378072679042816,
+        "payload_drift": 0.5894816523790359,
+        "avg_velocity": 0.24908685684204102,
+        "avg_force_magnitude": 0.3705142756019416,
+        "health_accuracy": 0.965,
+        "effectiveness_mae": 0.03437104983783853
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33301323652267456,
+        "payload_drift": 0.5860027700662613,
+        "avg_velocity": 0.20268656313419342,
+        "avg_force_magnitude": 0.36107828678283305,
+        "health_accuracy": 0.96,
+        "effectiveness_mae": 0.047570212935741034
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3283797800540924,
+        "payload_drift": 0.5837161731719971,
+        "avg_velocity": 0.16246749460697174,
+        "avg_force_magnitude": 0.3414811323008564,
+        "health_accuracy": 0.92,
+        "effectiveness_mae": 0.0499366171286748
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3332064747810364,
+        "payload_drift": 0.5881460952758789,
+        "avg_velocity": 0.22638624906539917,
+        "avg_force_magnitude": 0.36740105719533417,
+        "health_accuracy": 0.96,
+        "effectiveness_mae": 0.053297952332382686
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3345276713371277,
+        "payload_drift": 0.5853844469785691,
+        "avg_velocity": 0.20575998723506927,
+        "avg_force_magnitude": 0.35890061325040734,
+        "health_accuracy": 0.95,
+        "effectiveness_mae": 0.04205307669272669
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3309820890426636,
+        "payload_drift": 0.5843243879079819,
+        "avg_velocity": 0.18164916336536407,
+        "avg_force_magnitude": 0.3525589553055407,
+        "health_accuracy": 0.945,
+        "effectiveness_mae": 0.06254276751018666
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3289409875869751,
+        "payload_drift": 0.5832631367444993,
+        "avg_velocity": 0.16140466928482056,
+        "avg_force_magnitude": 0.329704971421868,
+        "health_accuracy": 0.89,
+        "effectiveness_mae": 0.08292235731248067
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33452117443084717,
+        "payload_drift": 0.5893393105268478,
+        "avg_velocity": 0.24313749372959137,
+        "avg_force_magnitude": 0.370055816201575,
+        "health_accuracy": 0.965,
+        "effectiveness_mae": 0.04901774216325116
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33194881677627563,
+        "payload_drift": 0.5877489560842514,
+        "avg_velocity": 0.2204236090183258,
+        "avg_force_magnitude": 0.3661516111705232,
+        "health_accuracy": 0.96,
+        "effectiveness_mae": 0.04771183911707299
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3264864981174469,
+        "payload_drift": 0.5824497455358505,
+        "avg_velocity": 0.14392073452472687,
+        "avg_force_magnitude": 0.31731799780357045,
+        "health_accuracy": 0.855,
+        "effectiveness_mae": 0.08431153887717079
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32266220450401306,
+        "payload_drift": 0.5812151581048965,
+        "avg_velocity": 0.11889287829399109,
+        "avg_force_magnitude": 0.29614812113730404,
+        "health_accuracy": 0.855,
+        "effectiveness_mae": 0.06403073111799026
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3251683712005615,
+        "payload_drift": 0.5818045121431351,
+        "avg_velocity": 0.13552483916282654,
+        "avg_force_magnitude": 0.32892595410867115,
+        "health_accuracy": 0.905,
+        "effectiveness_mae": 0.0569425165737633
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33189356327056885,
+        "payload_drift": 0.5848810368776322,
+        "avg_velocity": 0.18666183948516846,
+        "avg_force_magnitude": 0.347634565935969,
+        "health_accuracy": 0.93,
+        "effectiveness_mae": 0.05364542540947635
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3233530521392822,
+        "payload_drift": 0.5814082747697831,
+        "avg_velocity": 0.1236756294965744,
+        "avg_force_magnitude": 0.30932835956168414,
+        "health_accuracy": 0.875,
+        "effectiveness_mae": 0.06310904053187566
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3294295370578766,
+        "payload_drift": 0.5833963376283645,
+        "avg_velocity": 0.16858196258544922,
+        "avg_force_magnitude": 0.3482578733615705,
+        "health_accuracy": 0.94,
+        "effectiveness_mae": 0.060641752972912626
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33188313245773315,
+        "payload_drift": 0.5849662363529206,
+        "avg_velocity": 0.19012793898582458,
+        "avg_force_magnitude": 0.35588362180023453,
+        "health_accuracy": 0.95,
+        "effectiveness_mae": 0.05850906005862507
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.33392977714538574,
+        "payload_drift": 0.5873885297775269,
+        "avg_velocity": 0.21810497343540192,
+        "avg_force_magnitude": 0.36502183995516146,
+        "health_accuracy": 0.96,
+        "effectiveness_mae": 0.0517878141409222
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.32038983702659607,
+        "payload_drift": 0.580017164349556,
+        "avg_velocity": 0.10095986723899841,
+        "avg_force_magnitude": 0.24634040752880706,
+        "health_accuracy": 0.69,
+        "effectiveness_mae": 0.09785406631098217
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3212912678718567,
+        "payload_drift": 0.5805095618963242,
+        "avg_velocity": 0.10689524561166763,
+        "avg_force_magnitude": 0.26623808748346933,
+        "health_accuracy": 0.8,
+        "effectiveness_mae": 0.07105477391236936
+      }
+    ]
+  },
+  "config_2_0": {
+    "num_episodes": 20,
+    "avg_reward_mean": -0.3497595191001892,
+    "avg_reward_std": 0.0,
+    "payload_drift_mean": 0.587730783224106,
+    "payload_drift_std": 1.1102230246251565e-16,
+    "avg_velocity_mean": 0.29005512595176697,
+    "avg_velocity_std": 0.0,
+    "health_accuracy_mean": 0.7899999999999998,
+    "health_accuracy_std": 2.220446049250313e-16,
+    "effectiveness_mae_mean": 0.10302410149181222,
+    "effectiveness_mae_std": 1.3877787807814457e-17,
+    "episodes": [
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3497595191001892,
+        "payload_drift": 0.5877307832241059,
+        "avg_velocity": 0.29005512595176697,
+        "avg_force_magnitude": 0.3270070590261501,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.10302410149181221
+      }
+    ]
+  },
+  "config_0_2": {
+    "num_episodes": 20,
+    "avg_reward_mean": -0.3487107455730438,
+    "avg_reward_std": 0.0,
+    "payload_drift_mean": 0.5864602285623551,
+    "payload_drift_std": 1.1102230246251565e-16,
+    "avg_velocity_mean": 0.28665274381637573,
+    "avg_velocity_std": 0.0,
+    "health_accuracy_mean": 0.7899999999999998,
+    "health_accuracy_std": 2.220446049250313e-16,
+    "effectiveness_mae_mean": 0.0809734938721962,
+    "effectiveness_mae_std": 0.0,
+    "episodes": [
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3487107455730438,
+        "payload_drift": 0.586460228562355,
+        "avg_velocity": 0.28665274381637573,
+        "avg_force_magnitude": 0.30571662886146167,
+        "health_accuracy": 0.79,
+        "effectiveness_mae": 0.0809734938721962
+      }
+    ]
+  },
+  "config_2_1": {
+    "num_episodes": 20,
+    "avg_reward_mean": -0.35724579989910127,
+    "avg_reward_std": 0.00269494022550527,
+    "payload_drift_mean": 0.5976239854991438,
+    "payload_drift_std": 0.003417944168571737,
+    "avg_velocity_mean": 0.37595764845609664,
+    "avg_velocity_std": 0.036132172561939534,
+    "health_accuracy_mean": 0.8387500000000001,
+    "health_accuracy_std": 0.03573776014245995,
+    "effectiveness_mae_mean": 0.10483024784033572,
+    "effectiveness_mae_std": 0.013454278994712,
+    "episodes": [
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35647475719451904,
+        "payload_drift": 0.596667428612709,
+        "avg_velocity": 0.36492031812667847,
+        "avg_force_magnitude": 0.32200362154520307,
+        "health_accuracy": 0.87,
+        "effectiveness_mae": 0.09751899240479953
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3604091703891754,
+        "payload_drift": 0.601582704782486,
+        "avg_velocity": 0.41679874062538147,
+        "avg_force_magnitude": 0.29211547502863483,
+        "health_accuracy": 0.8,
+        "effectiveness_mae": 0.12166582424272426
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3558029532432556,
+        "payload_drift": 0.5957765543460846,
+        "avg_velocity": 0.3555220365524292,
+        "avg_force_magnitude": 0.3384617652353278,
+        "health_accuracy": 0.875,
+        "effectiveness_mae": 0.09320282552861302
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35853591561317444,
+        "payload_drift": 0.599325036406517,
+        "avg_velocity": 0.39323776960372925,
+        "avg_force_magnitude": 0.3013617050472449,
+        "health_accuracy": 0.8,
+        "effectiveness_mae": 0.1259628348086393
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35874107480049133,
+        "payload_drift": 0.5996031039953231,
+        "avg_velocity": 0.3965105414390564,
+        "avg_force_magnitude": 0.3005782394252428,
+        "health_accuracy": 0.8,
+        "effectiveness_mae": 0.12647354330868765
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3559996485710144,
+        "payload_drift": 0.5960339349508286,
+        "avg_velocity": 0.3581458032131195,
+        "avg_force_magnitude": 0.3333425935224538,
+        "health_accuracy": 0.87,
+        "effectiveness_mae": 0.09391824156845409
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35568657517433167,
+        "payload_drift": 0.5956249976158142,
+        "avg_velocity": 0.353999525308609,
+        "avg_force_magnitude": 0.34185659753951897,
+        "health_accuracy": 0.875,
+        "effectiveness_mae": 0.0927510910323534
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3622480034828186,
+        "payload_drift": 0.6038979578018189,
+        "avg_velocity": 0.44303590059280396,
+        "avg_force_magnitude": 0.2640190124931822,
+        "health_accuracy": 0.84,
+        "effectiveness_mae": 0.10859006573267659
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35594090819358826,
+        "payload_drift": 0.5959565097093582,
+        "avg_velocity": 0.3573448956012726,
+        "avg_force_magnitude": 0.33459343482135595,
+        "health_accuracy": 0.875,
+        "effectiveness_mae": 0.09373211245389626
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35558363795280457,
+        "payload_drift": 0.5954913550615311,
+        "avg_velocity": 0.3526683449745178,
+        "avg_force_magnitude": 0.34541813516164666,
+        "health_accuracy": 0.875,
+        "effectiveness_mae": 0.09235109637486608
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.353068083524704,
+        "payload_drift": 0.5923278123140335,
+        "avg_velocity": 0.32419222593307495,
+        "avg_force_magnitude": 0.31971307096863627,
+        "health_accuracy": 0.76,
+        "effectiveness_mae": 0.12075309203110493
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.36132872104644775,
+        "payload_drift": 0.6027236026525498,
+        "avg_velocity": 0.4293338656425476,
+        "avg_force_magnitude": 0.2715943125543082,
+        "health_accuracy": 0.8,
+        "effectiveness_mae": 0.11877123501351917
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.355000764131546,
+        "payload_drift": 0.5947476679086685,
+        "avg_velocity": 0.3455287218093872,
+        "avg_force_magnitude": 0.36457976174808976,
+        "health_accuracy": 0.87,
+        "effectiveness_mae": 0.08983937037217327
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3577978014945984,
+        "payload_drift": 0.5983366990089416,
+        "avg_velocity": 0.38200274109840393,
+        "avg_force_magnitude": 0.30742772145578917,
+        "health_accuracy": 0.795,
+        "effectiveness_mae": 0.11720953255747847
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35659781098365784,
+        "payload_drift": 0.5968283647298813,
+        "avg_velocity": 0.36660289764404297,
+        "avg_force_magnitude": 0.31949217537021307,
+        "health_accuracy": 0.87,
+        "effectiveness_mae": 0.098549181642307
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35449692606925964,
+        "payload_drift": 0.5941392076015473,
+        "avg_velocity": 0.3401854634284973,
+        "avg_force_magnitude": 0.35547397757232424,
+        "health_accuracy": 0.84,
+        "effectiveness_mae": 0.0968875736613395
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.3590022325515747,
+        "payload_drift": 0.5999271303415299,
+        "avg_velocity": 0.3999941349029541,
+        "avg_force_magnitude": 0.3007468334134488,
+        "health_accuracy": 0.8,
+        "effectiveness_mae": 0.12518278647549178
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35456013679504395,
+        "payload_drift": 0.5942162865400314,
+        "avg_velocity": 0.3408668041229248,
+        "avg_force_magnitude": 0.35685508512846054,
+        "health_accuracy": 0.845,
+        "effectiveness_mae": 0.09562657777638318
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.36285141110420227,
+        "payload_drift": 0.6047839695215225,
+        "avg_velocity": 0.4550464153289795,
+        "avg_force_magnitude": 0.24684890260421008,
+        "health_accuracy": 0.855,
+        "effectiveness_mae": 0.0953886272368972
+      },
+      {
+        "num_steps": 100,
+        "avg_reward": -0.35478946566581726,
+        "payload_drift": 0.5944893860816955,
+        "avg_velocity": 0.34321582317352295,
+        "avg_force_magnitude": 0.3621319897531704,
+        "health_accuracy": 0.86,
+        "effectiveness_mae": 0.09223035258430948
+      }
+    ]
+  }
+}

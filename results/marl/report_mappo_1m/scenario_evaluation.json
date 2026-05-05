@@ -1,0 +1,142 @@
+{
+  "settings": {
+    "eval_episodes": 20,
+    "failure_step": 50,
+    "episode_length": 100
+  },
+  "scenarios": {
+    "config_0_0": {
+      "num_episodes": 20,
+      "reward_mean": -27.283989586681127,
+      "reward_std": 1.5507098255027854,
+      "payload_drift_mean": 0.05841994051425076,
+      "payload_drift_std": 0.039848516593625864,
+      "payload_velocity_mean": 1.1619809322059154,
+      "payload_velocity_std": 0.2842066117128369,
+      "payload_ang_vel_mean": 6.06399502158165,
+      "payload_ang_vel_std": 1.5751299523574642,
+      "last_health_states": [
+        0,
+        0
+      ],
+      "last_effectiveness": [
+        1.0,
+        1.0
+      ]
+    },
+    "config_1_0": {
+      "num_episodes": 20,
+      "reward_mean": -28.264417799562217,
+      "reward_std": 0.34685732049304013,
+      "payload_drift_mean": 0.09162846877058052,
+      "payload_drift_std": 0.019479249121422786,
+      "payload_velocity_mean": 1.1207408010959625,
+      "payload_velocity_std": 0.0827273781622558,
+      "payload_ang_vel_mean": 4.524121737480163,
+      "payload_ang_vel_std": 0.4211921011177352,
+      "last_health_states": [
+        1,
+        0
+      ],
+      "last_effectiveness": [
+        0.3916825751345461,
+        1.0
+      ]
+    },
+    "config_0_1": {
+      "num_episodes": 20,
+      "reward_mean": -28.41716587767005,
+      "reward_std": 0.2000145718399092,
+      "payload_drift_mean": 0.03873465026534806,
+      "payload_drift_std": 0.0038271375816640828,
+      "payload_velocity_mean": 1.2989331245422364,
+      "payload_velocity_std": 0.05522668220666844,
+      "payload_ang_vel_mean": 8.96976284980774,
+      "payload_ang_vel_std": 0.29886066060857497,
+      "last_health_states": [
+        0,
+        1
+      ],
+      "last_effectiveness": [
+        1.0,
+        0.3147871316949842
+      ]
+    },
+    "config_1_1": {
+      "num_episodes": 20,
+      "reward_mean": -29.319387800991535,
+      "reward_std": 0.42190307467433946,
+      "payload_drift_mean": 0.11592715006653993,
+      "payload_drift_std": 0.02372498563736843,
+      "payload_velocity_mean": 1.0659803569316864,
+      "payload_velocity_std": 0.11872325954018755,
+      "payload_ang_vel_mean": 5.232377719879151,
+      "payload_ang_vel_std": 0.7584335826491849,
+      "last_health_states": [
+        1,
+        1
+      ],
+      "last_effectiveness": [
+        0.3131246403503077,
+        0.39151811821871846
+      ]
+    },
+    "config_2_0": {
+      "num_episodes": 20,
+      "reward_mean": -29.991035221517087,
+      "reward_std": 0.09245560812712053,
+      "payload_drift_mean": 0.18110142931617257,
+      "payload_drift_std": 0.0010596799170235788,
+      "payload_velocity_mean": 1.6987402260303497,
+      "payload_velocity_std": 0.008877338135393343,
+      "payload_ang_vel_mean": 4.026869332790374,
+      "payload_ang_vel_std": 0.015641384735203597,
+      "last_health_states": [
+        2,
+        0
+      ],
+      "last_effectiveness": [
+        0.0,
+        1.0
+      ]
+    },
+    "config_0_2": {
+      "num_episodes": 20,
+      "reward_mean": -29.38620182350278,
+      "reward_std": 0.10334852102248503,
+      "payload_drift_mean": 0.0547051210134354,
+      "payload_drift_std": 0.0020233824702870114,
+      "payload_velocity_mean": 1.3575713098049165,
+      "payload_velocity_std": 0.0637701323831398,
+      "payload_ang_vel_mean": 10.530502891540527,
+      "payload_ang_vel_std": 0.05643623922422565,
+      "last_health_states": [
+        0,
+        2
+      ],
+      "last_effectiveness": [
+        1.0,
+        0.0
+      ]
+    },
+    "config_2_1": {
+      "num_episodes": 20,
+      "reward_mean": -30.664364885538816,
+      "reward_std": 0.2454475272205182,
+      "payload_drift_mean": 0.20476690695224348,
+      "payload_drift_std": 0.0061424623492149725,
+      "payload_velocity_mean": 1.77120680809021,
+      "payload_velocity_std": 0.02125277356735298,
+      "payload_ang_vel_mean": 3.1021758198738096,
+      "payload_ang_vel_std": 0.10169645197742888,
+      "last_health_states": [
+        2,
+        1
+      ],
+      "last_effectiveness": [
+        0.0,
+        0.3415034249379463
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "mappo_timesteps": 512,
+    "episode_length": 100,
+    "failure_step": 50,
+    "meta_checkpoint": null
+  },
+  "mean_mappo_reward": -121.78606865803401,
+  "mean_meta_reward": -1.3342258135477703,
+  "mean_mappo_drift": 0.24240564704794618,
+  "mean_meta_drift": 0.23485793670018515,
+  "mean_mappo_velocity": 0.7015894903200465,
+  "mean_meta_velocity": 0.8247084021568298,
+  "mean_meta_health_acc": 0.3016666666666667,
+  "mean_meta_eff_mae": 0.4341408069177235,
+  "num_scenarios": 3
+}

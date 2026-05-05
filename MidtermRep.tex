@@ -1,0 +1,339 @@
+%%%%% Conference Version%%%%%%
+
+%\documentclass[letterpaper, 10 pt, conference]{ieeeconf}
+
+
+
+%%%% Brief Journal Paper version%%%%%
+\documentclass[letterpaper, 10 pt, journal, twoside]{IEEEtran}
+
+
+\usepackage{mathrsfs}
+\usepackage{amssymb}
+
+\usepackage{amsmath}
+\usepackage{epsfig}
+\usepackage{color}
+
+%%%% Selective part from steve.lib
+\newcommand{\rank}{{\rm rank\;}}
+\newcommand{\image}{{\rm Im\;}}
+\newcommand{\stack}{{\rm stack\;}}
+\newcommand{\Span}{{\rm span\;}}
+\newcommand{\diag}{{\rm diag\;}}
+\newcommand{\col}{{\rm col\;}}
+\newcommand{\cp}{{\rm cp\;}}
+\newcommand{\R}{\mathbb{R}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{problem}{Problem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{remark}{Remark}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{property}{Property}
+\newtheorem{conjecture}{Conjecture}
+\newtheorem{assumption}{Assumption}
+\newtheorem{exercise}{Exercise}
+\newtheorem{example}{Example}
+\def\n{{\bf n}}
+\def\m{{\bf m}}
+\def\r{{\bf r}}
+\def\c{{\bf c}}
+\def\scr#1{{\mathcal #1}}
+\def\rep#1{(\ref{#1})}
+\def\eq#1{\begin{equation}#1\end{equation}}
+\def\qed{ \rule{.1in}{.1in}}
+
+%%%%% Redefined the \matt to avoid conflicts with the amsmatch package
+\def\matt#1{\begin{bmatrix}#1\end{bmatrix}}
+
+
+%%%%% Final Version of Journal%%%%
+%
+%\IEEEoverridecommandlockouts
+%\overrideIEEEmargins
+
+
+\title{MIST: Meta-Learning Latent State Transitions for Implicit Recovery in Multi-Drone Payload Transport}
+
+
+\author{ Harshit Moondra
+\thanks{Your Affiliation}
+}
+
+
+
+\begin{document}
+
+\maketitle
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\begin{abstract}
+%Try to use two or three sentences to summarize your . (10pts)
+%\end{abstract}
+
+
+\section{Introduction and Motivation}
+
+Cooperative payload transport using teams of unmanned aerial vehicles (UAVs) has received significant attention in recent years due to its potential for logistics, construction, inspection, and disaster response. By distributing payload forces across multiple vehicles, such systems can achieve greater payload capacity and improved maneuverability compared to single-agent aerial manipulation. However, cooperative transport introduces strong dynamical coupling between agents through the payload, cables, and force distribution constraints. As a result, the stability of the transported payload depends critically on coordinated behavior among all agents in the team \cite{8567931,CHEN2025130032,nieto2026learningbasedgeometricleaderfollowercontrol}. Even small disturbances or modeling errors can propagate through the coupled system and cause payload oscillations or instability.
+
+Traditional cooperative control approaches rely on geometric control, passivity-based coordination, or distributed Model Predictive Control (MPC) to maintain stable payload transport \cite{8567931}. While these methods perform well under nominal operating conditions, they often assume bounded disturbances and fixed system models. In practice, multi-agent systems are susceptible to sudden failures such as actuator degradation, communication loss, or cable detachment. These events introduce discrete changes in the system dynamics and may invalidate assumptions used by nominal controllers. Identifying which agent is responsible for a failure is itself a challenging problem in multi-agent systems, as fault effects can propagate through team interactions and appear as global disturbances \cite{ge2025introducingfailureautomaticallyattributing}.
+
+Learning-based approaches have recently emerged as promising alternatives for handling complex dynamics and uncertainty in aerial manipulation. In particular, reinforcement learning and meta-learning techniques have demonstrated the ability to adapt policies to varying environmental conditions and system parameters. For example, model-based meta-reinforcement learning has been successfully applied to quadrotor flight with suspended payloads, enabling rapid adaptation to unknown payload dynamics \cite{Belkhale_2021}. Similarly, meta-reinforcement learning methods have been proposed for cooperative payload transport under variations such as wind disturbances and formation changes, showing improved trajectory tracking performance compared to conventional controllers \cite{CHEN2025130032}. 
+
+Meta-learning provides a framework for learning policies that can rapidly adapt to new tasks using limited data. Model-Agnostic Meta-Learning (MAML) demonstrated that neural network policies can be trained such that only a few gradient updates are required to adapt to new environments \cite{finn2017modelagnosticmetalearningfastadaptation}. Subsequent work introduced probabilistic latent context variables to represent task variations, enabling efficient off-policy meta-reinforcement learning and fast task inference \cite{rakelly2019efficientoffpolicymetareinforcementlearning}. More recent work has explored theoretical guarantees for meta-reinforcement learning with universal policy adaptation \cite{xu2024metareinforcementlearninguniversalpolicy} and contextual latent world models for learning task representations from offline data \cite{nakheai2026contextuallatentworldmodels}.
+
+In multi-agent systems, meta-learning has also been used to enable rapid adaptation in cooperative tasks \cite{9060109}. Recent studies show that learning latent task representations at the agent level can significantly improve coordination and adaptation in multi-agent reinforcement learning settings \cite{10905042}. These results suggest that latent-variable representations may provide an effective mechanism for identifying agent-specific failure modes within cooperative systems.
+
+Motivated by these developments, this work studies cooperative UAV payload transport under discrete agent failures using a latent-context meta-learning framework. Each agent is associated with a discrete latent health variable that represents nominal, degraded, or failed operating modes. Rather than assuming that these failure states are directly observable, the system learns to infer them from recent observation and action trajectories. By combining latent task inference with cooperative control policies, the proposed framework aims to enable rapid adaptation to agent failures while maintaining stable payload transport.
+
+\section{Problem Formulation}
+
+Consider a rigid payload of mass $M_p$ and inertia tensor $\mathbf{I}_p$ transported by $N$ UAVs. Let the payload configuration be
+
+\[
+Y = (p_p, R_p) \in SE(3)
+\]
+
+where $p_p \in \mathbb{R}^3$ denotes the payload center-of-mass position and $R_p \in SO(3)$ its orientation.
+
+Let the payload velocity be
+
+\[
+\nu =
+\begin{bmatrix}
+v_p \\
+\omega_p
+\end{bmatrix}
+\in \mathbb{R}^6
+\]
+
+where $v_p$ and $\omega_p$ denote translational and angular velocity.
+
+\subsection{Payload Dynamics}
+
+The Newton–Euler dynamics of the payload are
+
+\begin{equation}
+M_p \dot{v}_p = \sum_{i=1}^{N} f_i + M_p g e_3
+\end{equation}
+
+\begin{equation}
+\mathbf{I}_p \dot{\omega}_p =
+\sum_{i=1}^{N} r_i \times f_i
+-
+\omega_p \times (\mathbf{I}_p \omega_p)
+\end{equation}
+
+where
+
+\begin{itemize}
+\item $f_i \in \mathbb{R}^3$ is the force applied by UAV $i$
+\item $r_i$ is the lever arm from the payload center of mass to UAV $i$
+\end{itemize}
+
+Stacking the translational and rotational components yields the payload wrench
+
+\begin{equation}
+\mathcal{W} =
+\begin{bmatrix}
+F \\
+\tau
+\end{bmatrix}
+=
+\begin{bmatrix}
+M_p(\dot{v}_p - g e_3) \\
+\mathbf{I}_p \dot{\omega}_p + \omega_p \times (\mathbf{I}_p \omega_p)
+\end{bmatrix}
+\end{equation}
+
+\subsection{Team Wrench Generation}
+
+Define the stacked control input
+
+\[
+u =
+\begin{bmatrix}
+f_1^T & \dots & f_N^T
+\end{bmatrix}^T
+\in \mathbb{R}^{3N}
+\]
+
+The wrench produced by the UAV ensemble can be written as
+
+\begin{equation}
+\mathcal{W} = \mathbf{G}u
+\end{equation}
+
+where the grasp matrix is
+
+\[
+\mathbf{G} =
+\begin{bmatrix}
+\mathbf{I}_3 & \dots & \mathbf{I}_3 \\
+\hat r_1 & \dots & \hat r_N
+\end{bmatrix}
+\]
+
+and $\hat r_i$ denotes the skew-symmetric matrix corresponding to $r_i$.
+
+\subsection{Attainable Wrench Set}
+
+The set of all payload wrenches that can be generated by the UAV ensemble is called the \textit{Attainable Wrench Set} (AWS):
+
+\begin{equation}
+\mathcal{A} =
+\{
+\mathcal{W} \in \mathbb{R}^6
+\mid
+\mathcal{W} = \mathbf{G}u,
+\;
+\|f_i\| \le f_{max}
+\}
+\end{equation}
+
+Geometrically, $\mathcal{A}$ is a convex set in wrench space that characterizes the force generation capability of the UAV team. The size of this set determines the robustness of the transport system to disturbances.
+
+Successful payload transport requires that the desired wrench remains inside this set:
+
+\begin{equation}
+\mathcal{W}_{des} \in \mathcal{A}.
+\end{equation}
+
+\subsection{Force Allocation}
+
+Given a desired payload wrench $\mathcal{W}_{des}$, the force allocation problem can be formulated as
+
+\begin{equation}
+u^\star
+=
+\arg\min_{u}
+\|
+\mathbf{G}u - \mathcal{W}_{des}
+\|_Q^2
++
+u^T R u
+\end{equation}
+
+subject to actuator constraints
+
+\[
+\|f_i\| \le f_{max}, \quad i = 1,\dots,N
+\]
+
+where $Q \succeq 0$ weights wrench tracking error and $R \succ 0$ penalizes control effort.
+
+
+\section{Your Plan/Idea to Solve the Proposed Problem}
+
+The main challenge is that cooperative payload transport is highly coupled: a change in the contribution of one UAV affects the wrench feasibility of the entire team. In practice, abrupt events such as actuator degradation, motor failure, or cable detachment introduce unobserved changes in the effective team dynamics. These changes are not directly measured, but instead appear indirectly through mismatches between commanded forces and observed payload motion.
+
+To address this, I propose to augment the nominal transport model with a latent health representation for each UAV. Let
+\[
+b_i \in \{0,1,2\}, \qquad i=1,\dots,N
+\]
+denote the latent operating mode of UAV $i$, where $b_i=0$ represents nominal operation, $b_i=1$ degraded operation, and $b_i=2$ failure. The team health state is
+\[
+b = [b_1,\dots,b_N]^T.
+\]
+
+Since $b$ is not directly observable, the controller will infer it from recent trajectories of observations and actions. Let
+\[
+\tau_t = (o_{t-k}, a_{t-k}, \dots, o_t, a_t)
+\]
+denote a history window of observations and controls. A context encoder
+\begin{equation}
+z_t = g_\phi(\tau_t)
+\end{equation}
+maps this trajectory into a latent embedding $z_t$ that summarizes the hidden operating regime. This encoder will be implemented using either a GRU-based recurrent model or an attention-based temporal encoder. The GRU provides compact temporal memory, while attention may better capture inter-agent dependencies and identify which UAV is responsible for the observed mismatch.
+The encoder is trained so that the latent context explains the residual dynamics
+\begin{equation}
+r_t = \mathcal{W}_{obs,t} - \mathbf{G}u_t,
+\end{equation}
+where $r_t$ captures the mismatch between predicted and observed payload wrench.
+
+The latent embedding is then used to estimate the health state:
+\begin{equation}
+\hat b_t = h_\psi(z_t),
+\end{equation}
+or, probabilistically,
+\begin{equation}
+q_\psi(b \mid \tau_t).
+\end{equation}
+
+Using the inferred context, the nominal grasp matrix is replaced by a context-conditioned grasp matrix
+\begin{equation}
+\mathbf{G}(\hat b_t) =
+\begin{bmatrix}
+\alpha_1(\hat b_t)\mathbf{I}_3 & \cdots & \alpha_N(\hat b_t)\mathbf{I}_3 \\
+\alpha_1(\hat b_t)\hat r_1 & \cdots & \alpha_N(\hat b_t)\hat r_N
+\end{bmatrix},
+\end{equation}
+where $\alpha_i(\hat b_t)$ is an effectiveness coefficient associated with UAV $i$. For example,
+\[
+\alpha_i =
+\begin{cases}
+1, & \text{nominal},\\
+\rho_i \in (0,1), & \text{degraded},\\
+0, & \text{failed}.
+\end{cases}
+\]
+
+The reconfigured force allocation is then obtained by solving
+\begin{equation}
+u^\star_t
+=
+\arg\min_{u}
+\;
+\|\mathbf{G}(\hat b_t)u - \mathcal{W}_{des}\|_Q^2 + u^T R u
+\end{equation}
+subject to
+\[
+\|f_i\| \leq f_{\max}.
+\]
+
+In parallel, a meta-policy conditioned on the inferred context will be learned:
+\begin{equation}
+\pi_\theta(a_t \mid s_t, z_t),
+\end{equation}
+where $s_t$ is the current system state and $z_t$ is the latent context. This allows the controller to adapt not only the low-level wrench allocation, but also the higher-level transport behavior.
+
+Training will follow a meta-learning setup over a task distribution
+\[
+\mathcal{T} \sim p(\mathcal{T}),
+\]
+where each task corresponds to a different combination of payload parameters, external disturbances, and UAV failure scenarios. The training objective is
+\begin{equation}
+\min_{\theta,\phi,\psi}
+\mathbb{E}_{\mathcal{T} \sim p(\mathcal{T})}
+\left[
+\sum_{t=0}^{T} \ell(s_t,a_t,b_t)
+\right],
+\end{equation}
+so that the learned encoder and policy can rapidly adapt to previously unseen faults from limited online data.
+
+In summary, the idea is to combine latent-context inference with context-conditioned wrench allocation and meta-policy adaptation. This should enable the system to identify hidden changes in UAV effectiveness, attribute them to specific agents, and recover payload stability much faster than nominal controllers.
+
+%\section{Further Improvements}
+%Present your ideas to perform further research (40pts)
+
+
+\bibliographystyle{unsrt}
+\bibliography{Reference}
+
+
+\end{document}
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,134 @@
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+
+[Testing] Failure config: [0 2]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+  Step 100/100
+  Avg Reward: -1.334
+  Payload Drift: 0.235 m
+  Avg Velocity: 0.825 m/s
+
+[Testing] Failure config: [2 0]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+  Step 100/100
+  Avg Reward: -1.334
+  Payload Drift: 0.235 m
+  Avg Velocity: 0.825 m/s
+
+[Testing] Failure config: [1 1]
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+  Step 100/100
+  Avg Reward: -1.334
+  Payload Drift: 0.235 m
+  Avg Velocity: 0.824 m/s
+{
+  "settings": {
+    "mappo_timesteps": 512,
+    "episode_length": 100,
+    "failure_step": 50,
+    "meta_checkpoint": null
+  },
+  "mappo": {
+    "config_0_2": {
+      "episode_reward": -121.7843217253685,
+      "episode_length": 100,
+      "payload_drift": 0.24247330567436995,
+      "avg_velocity": 0.702422787424124,
+      "payload_ang_vel_norm": 3.9415074270561092,
+      "health_states": [
+        0,
+        2
+      ],
+      "effectiveness": [
+        1.0,
+        0.0
+      ]
+    },
+    "config_2_0": {
+      "episode_reward": -121.79947692155838,
+      "episode_length": 100,
+      "payload_drift": 0.2421916038606901,
+      "avg_velocity": 0.69762763437388,
+      "payload_ang_vel_norm": 3.968446414781679,
+      "health_states": [
+        2,
+        0
+      ],
+      "effectiveness": [
+        0.0,
+        1.0
+      ]
+    },
+    "config_1_1": {
+      "episode_reward": -121.77440732717514,
+      "episode_length": 100,
+      "payload_drift": 0.24255203160877842,
+      "avg_velocity": 0.7047180491621352,
+      "payload_ang_vel_norm": 3.9555379713316934,
+      "health_states": [
+        1,
+        1
+      ],
+      "effectiveness": [
+        0.33485171988061624,
+        0.30808735897613027
+      ]
+    }
+  },
+  "meta_adaptation": {
+    "config_0_2": {
+      "num_steps": 100,
+      "avg_reward": -1.3342405557632446,
+      "payload_drift": 0.23484694957733154,
+      "avg_velocity": 0.8246522545814514,
+      "avg_force_magnitude": 4.0327770315966465,
+      "health_accuracy": 0.215,
+      "effectiveness_mae": 0.5012218764424324
+    },
+    "config_2_0": {
+      "num_steps": 100,
+      "avg_reward": -1.334251046180725,
+      "payload_drift": 0.234883114695549,
+      "avg_velocity": 0.8253942728042603,
+      "avg_force_magnitude": 4.033268841094792,
+      "health_accuracy": 0.135,
+      "effectiveness_mae": 0.4944425430893898
+    },
+    "config_1_1": {
+      "num_steps": 100,
+      "avg_reward": -1.3341858386993408,
+      "payload_drift": 0.23484374582767487,
+      "avg_velocity": 0.8240786790847778,
+      "avg_force_magnitude": 4.032136384387238,
+      "health_accuracy": 0.555,
+      "effectiveness_mae": 0.30675800122134833
+    }
+  }
+}
