@@ -1,0 +1,39 @@
+{
+  "algo": "mappo",
+  "episodes_completed": 16,
+  "checkpoint": "gym-pybullet-drones/gym_pybullet_drones/examples/results_test/smoke_mappo/checkpoint.pt",
+  "episode_summaries_json": "gym-pybullet-drones/gym_pybullet_drones/examples/results_test/smoke_mappo/episode_summaries.json",
+  "episode_summaries_csv": "gym-pybullet-drones/gym_pybullet_drones/examples/results_test/smoke_mappo/episode_summaries.csv",
+  "last_episode": {
+    "episode_reward": -15.933557569980621,
+    "episode_length": 16,
+    "payload_pos": [
+      0.007358769420534372,
+      0.00647941417992115,
+      0.4526587426662445
+    ],
+    "payload_rpy": [
+      0.5733562707901001,
+      -0.489561527967453,
+      -0.27175372838974
+    ],
+    "payload_vel": [
+      0.1081376001238823,
+      0.09745553880929947,
+      -0.6291135549545288
+    ],
+    "payload_ang_vel": [
+      9.178683280944824,
+      -8.858224868774414,
+      -2.36954402923584
+    ],
+    "health_states": [
+      0,
+      0
+    ],
+    "effectiveness": [
+      1.0,
+      1.0
+    ]
+  }
+}

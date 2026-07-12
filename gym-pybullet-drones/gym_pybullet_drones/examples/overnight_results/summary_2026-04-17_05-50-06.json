@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "success": false,
+    "log": "overnight_results/baseline_2026-04-17_05-45-28.log"
+  },
+  "mist": {
+    "success": true,
+    "log": "overnight_results/mist_2026-04-17_05-45-56.log"
+  }
+}

@@ -1,0 +1,68 @@
+# QUICK START - JUST RUN THESE COMMANDS
+
+## Option 1: Bash Scripts (Simplest)
+
+```bash
+cd gym-pybullet-drones/gym_pybullet_drones/examples/
+
+# Run BOTH (baseline + MIST) - 8-12 hours on CPU
+bash run_both.sh
+
+# Or run individually:
+bash run_baseline.sh    # Baseline only - 4-6 hours
+bash run_mist.sh       # MIST only - 4-6 hours
+```
+
+---
+
+## Option 2: Direct Python Commands
+
+```bash
+cd gym-pybullet-drones/gym_pybullet_drones/examples/
+
+# Baseline
+python3 baseline_training.py --num-episodes 100 --num-epochs 100 --device cpu
+
+# MIST
+python3 mist_pipeline.py --num-episodes 100 --num-epochs 100 --device cpu
+```
+
+---
+
+## Option 3: Sequential in Terminal
+
+```bash
+cd gym-pybullet-drones/gym_pybullet_drones/examples/
+
+# Run baseline first
+python3 baseline_training.py --num-episodes 100 --num-epochs 100 --device cpu
+
+# Then run MIST
+python3 mist_pipeline.py --num-episodes 100 --num-epochs 100 --device cpu
+```
+
+---
+
+## After Training
+
+```bash
+# Compare results
+python3 analyze_results.py baseline_checkpoints/ results/
+
+# View logs
+cat overnight_results/baseline_*.log | tail -50
+cat overnight_results/mist_*.log | tail -50
+```
+
+---
+
+## THAT'S IT!
+
+Choose Option 1 (bash scripts) for the simplest approach. They will:
+- Show all output in real-time
+- Save logs automatically
+- Run for 8-12 hours on CPU
+- Produce results you can compare
+
+No subprocess complexity, no background processes, just pure training output you can watch.
+
