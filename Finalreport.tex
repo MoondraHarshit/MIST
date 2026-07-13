@@ -672,6 +672,26 @@ The elevated drift confirms that MADDPG's deterministic policy optimises
 for episode survival over precise hover, and its lack of fault context limits
 it to reactive, observation-only compensation.
 
+\section{Conclusion}
+
+This paper investigated fault-tolerant cooperative payload transport with two
+Crazyflie-class UAVs under mid-episode actuator degradation and failure.
+The proposed MIST framework augments a MAPPO controller with a learned latent
+fault representation inferred from recent trajectory history, together with a
+latent warmup schedule that stabilizes the integration of encoder context into
+on-policy training.
+
+Across the seven evaluated fault configurations, MIST achieved mean episode
+reward comparable to Vanilla MAPPO while exhibiting substantially lower reward
+variance, indicating more reliable behavior across repeated trials.
+On payload positioning, both on-policy methods outperformed the MADDPG
+baseline, with MIST matching Vanilla MAPPO in mean drift while maintaining
+more consistent reward under changing health conditions.
+Taken together, these results support the main claim of the project: explicit
+latent health estimation can improve the robustness and repeatability of
+multi-agent payload transport, even when average-return gains remain modest at
+the present training scale.
+
 \subsection{Limitations}
 
 The experiments reported here constitute a \emph{pilot study} intended to
@@ -752,7 +772,6 @@ physical deployment on Crazyflie hardware.
 
 
 \end{document}
-
 
 
 
